@@ -3,7 +3,7 @@ export const metadata: Metadata = {
   title: "Frontend Development",
   description: "Flutter product work, API integration, UI implementation, and cross-stack debugging evidence.",
   alternates: {
-    canonical: "/frontend",
+    canonical: "/frontend", languages: { en: "/frontend", de: "/de/frontend" },
   },
   openGraph: {
     type: "website",

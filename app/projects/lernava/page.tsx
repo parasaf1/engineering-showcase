@@ -3,7 +3,7 @@ export const metadata: Metadata = {
   title: "LearnAva Case Study",
   description: "A cross-stack Flutter and FastAPI learning-product engineering case study.",
   alternates: {
-    canonical: "/projects/lernava",
+    canonical: "/projects/lernava", languages: { en: "/projects/lernava", de: "/de/projects/lernava" },
   },
   openGraph: {
     type: "website",

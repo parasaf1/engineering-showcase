@@ -3,7 +3,7 @@ export const metadata: Metadata = {
   title: "Backend & Full-stack Engineering",
   description: "Python, FastAPI, service boundaries, persistence, testing, and containerized development evidence.",
   alternates: {
-    canonical: "/backend",
+    canonical: "/backend", languages: { en: "/backend", de: "/de/backend" },
   },
   openGraph: {
     type: "website",

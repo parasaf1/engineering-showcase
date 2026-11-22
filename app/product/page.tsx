@@ -3,7 +3,7 @@ export const metadata: Metadata = {
   title: "Technical Product Builder",
   description: "Requirements, architecture, technical decisions, validation, and iterative product delivery evidence.",
   alternates: {
-    canonical: "/product",
+    canonical: "/product", languages: { en: "/product", de: "/de/product" },
   },
   openGraph: {
     type: "website",

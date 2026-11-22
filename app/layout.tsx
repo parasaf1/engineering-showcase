@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: { default: "Parsa Afshar Fard — Product Builder & Software Engineer", template: "%s — Parsa Afshar Fard" },
   description: "Engineering portfolio spanning frontend development, backend systems, multi-agent AI platforms, and end-to-end product execution.",
   authors: [{ name: "Parsa Afshar Fard" }],
-  alternates: { canonical: "/" },
+  alternates: { canonical: "/", languages: { en: "/", de: "/de" } },
   openGraph: { type: "website", url: "/", title: "Parsa Afshar Fard — Engineering Portfolio", description: "Selected product and engineering work across frontend, backend, AI systems, and product execution.", siteName: "Parsa Afshar Fard — Engineering Portfolio" },
 };
 
