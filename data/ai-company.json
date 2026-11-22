@@ -3,24 +3,30 @@
   "project_id": "ai-company",
   "display_name": "AI Company / Extera",
   "status": "Active development",
-  "current_milestone": "Phase 13D - JARVIS Commercial Entitlement and Runtime E2E",
-  "public_summary": "AI Extera implements tenant-aware commercial access contracts for its JARVIS customer experience, including persistent entitlements, feature-level access checks, tenant-scoped business binding, and validated local runtime integration. Production API enforcement remains a separate release requirement.",
+  "current_milestone": "Phase 14 — SEVERUS owner assistant: local voice validation and governed workflows (in progress)",
+  "public_summary": "Extera AI Company is a governed multi-agent platform with a dedicated SEVERUS owner-assistant experience. Phase 14 has validated free-tier public-model inference, local Windows microphone capture, and Persian speech recognition on real hardware. Authorization boundaries, source provenance, and test-driven engineering remain central; the full assistant and production release are still in progress.",
   "highlights": [
-    "Per-customer JARVIS entitlements support active, suspended, and revoked states, effective dates, and expirations.",
-    "Feature-level commercial access is revalidated on each request without granting execution or approval authority.",
-    "Customer identity and tenant-bound business selection are composed with the existing execution-context boundary.",
-    "Revoked and cross-tenant requests are rejected before the runtime resolver is called.",
-    "16 integrated access tests and 16 local real-runtime E2E tests validate expected success and failure paths.",
-    "833 platform regression tests pass at the Phase 13D core-level milestone."
+    "Integrated a real opt-in free-model inference path through policy-owned routing and a local zero-spend request ledger.",
+    "Implemented explicit, local-only microphone capture and offline Whisper speech-to-text adapters; no always-on listening or cloud audio upload.",
+    "Benchmarked multilingual and Persian-specialized speech models on the owner's Windows hardware, showing a substantial Persian accuracy improvement but measurable CPU latency.",
+    "Added hash-verified local model installation, language-scoped model selection, Windows Unicode error handling, and reproducible voice diagnostics.",
+    "Developed read-only owner conversations and approval-aware task workflows with scoped identity, audit, and failure boundaries.",
+    "1,315 offline regression tests passed on Linux with a successful Windows integration suite in the Phase 14 development branch."
   ],
   "verification": [
-    "Only allowlisted public metadata is exported.",
-    "Private source, secrets, customer information, and execution credentials are not published.",
-    "The tested runtime is a local provisioned tenant fixture, not a deployed production API.",
-    "Production authentication, entrypoint enforcement, and deployed authorization E2E remain open."
+    "Phase 14 implementation and CI are validated on a development branch; this is not a production-deployment or completed autonomous-operations claim.",
+    "Live public free-model inference and Persian speech-to-text were observed on the owner's Windows device; spoken replies and full voice conversation remain unverified.",
+    "Persian-specialized local speech recognition is accuracy-oriented but currently requires roughly 19–23 seconds for a 10-second sample on the measured CPU trials.",
+    "End-to-end independently verified multi-agent missions, real business source coverage, owner-consented integrations, and 24/7 operation remain release gates.",
+    "Private source, model API keys, prompts, personal memory, user records, and commercial customer information are excluded from publication.",
+    "Public portfolio only describes sanitized engineering evidence; verified Phase 14 work remains on an unmerged development branch."
   ],
-  "public_update": "publish Phase 13D commercial access milestone",
+  "public_update": "verified SEVERUS Phase 14 local Persian speech and free inference",
   "recent_updates": [
+    {
+      "date": "2026-11-22",
+      "text": "verified SEVERUS Phase 14 local Persian speech and free inference"
+    },
     {
       "date": "2026-11-08",
       "text": "publish Phase 13D commercial access milestone"
@@ -48,10 +54,6 @@
     {
       "date": "2026-11-08",
       "text": "persist business profiles with legacy compatibility"
-    },
-    {
-      "date": "2026-11-08",
-      "text": "add customer installer provisioning service"
     }
   ]
 }
