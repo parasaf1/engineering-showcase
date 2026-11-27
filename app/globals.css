@@ -113,3 +113,14 @@ nav a:hover { color:var(--accent); }
 .motion-caption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.65rem; padding:1rem; }
 .motion-caption a { color:var(--accent); font-weight:750; }
 @media (max-width:620px) { .engineering-motion .motion-grid { grid-template-columns:1fr; } }
+
+/* Neon violet + cyan identity shared with the GitHub profile. */
+:root { --navy:#151c38; --accent:#6240a0; --accent-2:#f0eafa; }
+.project-section,.approach-section { background:linear-gradient(125deg,#101e34,#251a43); }
+.project-card { background:linear-gradient(145deg,#172c45,#252044); border-color:#564681; }
+.project-section .section-label,.approach-section .section-label,.text-link { color:#c4a5ff; }
+.project-card .text-link { color:#8ce5f6; }
+.evidence-card .text-link { color:var(--accent); }
+.contact-section { background:linear-gradient(120deg,#e1f0f6,#efe8fa); }
+.motion-grid article { border-color:#c8b9e4; }
+.site-footer { background:linear-gradient(110deg,#0d2229,#211b3d); }
