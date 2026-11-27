@@ -27,6 +27,13 @@ def payload(update=""):
 
 
 class RendererTests(unittest.TestCase):
+    def test_canonical_public_names(self):
+        data = renderer.validate({**payload("Extera milestone"), "display_name": "LearnAva / Zabanyar"})
+        self.assertEqual(data["display_name"], "LearnAva")
+        self.assertEqual(data["public_update"], "AI Company milestone")
+        ai = renderer.validate({**payload(), "project_id": "ai-company", "display_name": "Extera"})
+        self.assertEqual(ai["display_name"], "AI Company")
+
     def test_empty_update_changes_status_without_creating_achievement(self):
         validated = renderer.validate(payload())
         self.assertEqual(renderer.next_updates(validated, []), [])

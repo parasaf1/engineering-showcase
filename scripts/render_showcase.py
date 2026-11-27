@@ -45,6 +45,15 @@ def fail(message: str) -> None:
     raise SystemExit(f"showcase renderer rejected payload: {message}")
 
 
+def public_name_text(value: str) -> str:
+    value = re.sub(r"\b(?:AI Company\s*/\s*Extera|Extera\s*/\s*AI Company|Extera AI Company|Extera\s*/\s*SEVERUS)\b", "AI Company", value, flags=re.I)
+    value = re.sub(r"\bLearnAva\s*/\s*Zabanyar\b", "LearnAva", value, flags=re.I)
+    value = re.sub(r"\bExtera\b", "AI Company", value, flags=re.I)
+    value = re.sub(r"\b(?:Zabanyar|LernAva)\b", "LearnAva", value, flags=re.I)
+    value = re.sub(r"\bSEVERUS owner[- ]assistant\b", "owner assistant", value, flags=re.I)
+    return re.sub(r"\bSEVERUS\b", "owner assistant", value, flags=re.I)
+
+
 def validate(payload: Any) -> dict[str, Any]:
     if not isinstance(payload, dict):
         fail("top level must be an object")
@@ -76,6 +85,12 @@ def validate(payload: Any) -> dict[str, Any]:
     for pattern in SECRET_PATTERNS:
         if pattern.search(serialized):
             fail("content resembles a credential or private key")
+    payload = dict(payload)
+    payload["display_name"] = {"lernava": "LearnAva", "ai-company": "AI Company"}[payload["project_id"]]
+    for key in ("status", "current_milestone", "public_summary", "public_update"):
+        payload[key] = public_name_text(payload[key])
+    for key in ("highlights", "verification"):
+        payload[key] = [public_name_text(item) for item in payload[key]]
     return payload
 
 
@@ -87,7 +102,7 @@ def load_existing(path: Path) -> list[dict[str, str]]:
     if not isinstance(updates, list):
         return []
     return [
-        item
+        {"date": item["date"], "text": public_name_text(item["text"])}
         for item in updates
         if isinstance(item, dict)
         and set(item) == {"date", "text"}

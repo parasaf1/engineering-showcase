@@ -83,3 +83,15 @@ test("aggregates only explicit achievements in newest-first order", () => {
     rmSync(root, { recursive: true, force: true });
   }
 });
+
+test("normalizes legacy public project names", () => {
+  const root = fixture();
+  try {
+    writeFileSync(join(root, "data", "lernava.json"), JSON.stringify({ ...valid, display_name: "LearnAva / Zabanyar", public_summary: "Zabanyar learning flow" }));
+    const result = loadProjectData("lernava", root);
+    assert.equal(result.display_name, "LearnAva");
+    assert.equal(result.public_summary, "LearnAva learning flow");
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+});

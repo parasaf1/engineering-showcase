@@ -81,6 +81,16 @@ function isUpdates(value: unknown): value is Array<{ date: string; text: string 
   });
 }
 
+function publicNameText(value: string): string {
+  return value
+    .replace(/\b(?:AI Company\s*\/\s*Extera|Extera\s*\/\s*AI Company|Extera AI Company|Extera\s*\/\s*SEVERUS)\b/gi, "AI Company")
+    .replace(/\bLearnAva\s*\/\s*Zabanyar\b/gi, "LearnAva")
+    .replace(/\bExtera\b/gi, "AI Company")
+    .replace(/\b(?:Zabanyar|LernAva)\b/gi, "LearnAva")
+    .replace(/\bSEVERUS owner[- ]assistant\b/gi, "owner assistant")
+    .replace(/\bSEVERUS\b/gi, "owner assistant");
+}
+
 function validate(value: unknown, expectedId: ProjectId): ProjectStatus {
   if (!value || typeof value !== "object" || Array.isArray(value)) {
     throw new Error("Invalid public project data: expected an object");
@@ -103,13 +113,13 @@ function validate(value: unknown, expectedId: ProjectId): ProjectStatus {
   return {
     schema_version: 1,
     project_id: expectedId,
-    display_name: data.display_name as string,
-    status: data.status as string,
-    current_milestone: data.current_milestone as string,
-    public_summary: data.public_summary as string,
-    highlights: data.highlights as string[],
-    verification: data.verification as string[],
-    recent_updates: (data.recent_updates as Array<{ date: string; text: string }> | undefined) ?? [],
+    display_name: fallback[expectedId].display_name,
+    status: publicNameText(data.status as string),
+    current_milestone: publicNameText(data.current_milestone as string),
+    public_summary: publicNameText(data.public_summary as string),
+    highlights: (data.highlights as string[]).map(publicNameText),
+    verification: (data.verification as string[]).map(publicNameText),
+    recent_updates: ((data.recent_updates as Array<{ date: string; text: string }> | undefined) ?? []).map((item) => ({ date: item.date, text: publicNameText(item.text) })),
     available: true,
   };
 }
