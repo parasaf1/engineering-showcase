@@ -1,3 +1,4 @@
+import { EngineeringMotion } from "@/components/engineering-motion";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { loadProjectData } from "@/lib/projects";
@@ -24,7 +25,7 @@ export default function GermanHome() {
       <h1>Produktentwickler <span>&amp; Software Engineer</span></h1>
       <p className="hero-copy">Ich entwickle digitale Produkte von der Idee bis zu überprüfbaren Funktionen: Frontend, Backend, KI-Systeme und technische Koordination.</p>
       <p><b>Deutsch:</b> B2 (Selbsteinschätzung) · <b>Geplanter Standort:</b> Wien, Österreich</p>
-      <div className="hero-actions"><a className="button" href="#projekte">Projekte ansehen</a><a className="button secondary" href="mailto:afsharparsa725@gmail.com">Kontakt aufnehmen</a></div>
+      <div className="hero-actions"><a className="button" href="#projekte">Projekte ansehen</a><a className="button secondary" href="mailto:afsharparsa725@gmail.com">Kontakt aufnehmen</a><a className="button secondary" href="https://github.com/parasaf1">GitHub-Profil</a></div>
       <div className="role-strip"><span>Frontend</span><span>Backend</span><span>KI-Systeme</span><span>Produktumsetzung</span></div>
     </section>
     <section className="section shell"><p className="section-label">Kompetenzfelder</p>
@@ -48,6 +49,7 @@ export default function GermanHome() {
         </article>
       </div>
     </div></section>
+    <EngineeringMotion german />
     <section className="section shell"><p className="section-label">Meine Arbeitsweise</p><h2>KI-unterstützt, menschlich geprüft</h2>
       <div className="approach-list"><p><b>Praxisorientiert.</b> Entwicklung anhand echter Produktanforderungen.</p>
         <p><b>Nachvollziehbar.</b> Sicherheit, Berechtigungen und Fehlerbehandlung mitdenken.</p>

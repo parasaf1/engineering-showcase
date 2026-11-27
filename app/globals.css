@@ -100,3 +100,16 @@ nav a:hover { color:var(--accent); }
 .language-switch a { display:inline-block; min-width:2.4rem; padding:.23rem .5rem; border-radius:999px; text-align:center; }
 .language-switch a[aria-current="page"] { background:var(--navy); color:white; }
 .language-switch a[aria-current="page"]:hover { color:white; }
+
+/* Shared GitHub/portfolio identity: navy, cyan and evidence-led motion. */
+:root { --navy:#102a42; --accent:#126789; --accent-2:#e1f0f6; }
+.project-card { background:#17364f; border-color:#36556d; }
+.project-section .section-label,.approach-section .section-label,.text-link { color:#8ce5f6; }
+.evidence-card .text-link { color:var(--accent); }
+.contact-section { background:#e1f0f6; }
+.engineering-motion .motion-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin-bottom:1.5rem; }
+.motion-grid article { overflow:hidden; border:1px solid var(--line); border-radius:16px; background:var(--card); }
+.motion-grid img { display:block; width:100%; height:auto; background:#0b1728; image-rendering:auto; }
+.motion-caption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.65rem; padding:1rem; }
+.motion-caption a { color:var(--accent); font-weight:750; }
+@media (max-width:620px) { .engineering-motion .motion-grid { grid-template-columns:1fr; } }
