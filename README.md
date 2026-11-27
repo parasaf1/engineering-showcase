@@ -2,7 +2,7 @@
 
 This repository is both Parsa Afshar Fard's public engineering portfolio and a sanitized evidence layer for selected private projects.
 
-The recruiter experience comes first: the Next.js site presents role-specific evidence for frontend, backend/full-stack, AI systems, and technical product work, with detailed LearnAva and AI Company / Extera case studies.
+The recruiter experience comes first: the Next.js site presents role-specific evidence for frontend, backend/full-stack, AI systems, and technical product work, with detailed LearnAva and AI Company case studies.
 
 ## Run locally
 

@@ -82,5 +82,5 @@ AI-assisted German-learning and exam-preparation product with Flutter, FastAPI, 
 
 ### Recent updates
 
-- 2026-11-01: connect LernAva publisher
+- 2026-11-01: connect LearnAva publisher
 <!-- SHOWCASE-AUTO:END -->

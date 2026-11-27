@@ -1,8 +1,8 @@
-# AI Company / Extera — Engineering Case Study
+# AI Company — Engineering Case Study
 
 ## Overview
 
-AI Company / Extera is a multi-agent AI platform designed around controlled execution, provider routing, persistent state, approvals, memory boundaries, and verifiable outcomes.
+AI Company is a multi-agent AI platform designed around controlled execution, provider routing, persistent state, approvals, memory boundaries, and verifiable outcomes.
 
 ## Problem / Product Goal
 
@@ -65,9 +65,9 @@ Source, prompts, agent instructions, credentials, private memory, customer conte
 ## Current public status
 
 **Status:** Active development  
-**Current milestone:** Phase 14 — SEVERUS owner assistant: local voice validation and governed workflows (in progress)
+**Current milestone:** Phase 14 — owner assistant: local voice validation and governed workflows (in progress)
 
-Extera AI Company is a governed multi-agent platform with a dedicated SEVERUS owner-assistant experience. Phase 14 has validated free-tier public-model inference, local Windows microphone capture, and Persian speech recognition on real hardware. Authorization boundaries, source provenance, and test-driven engineering remain central; the full assistant and production release are still in progress.
+AI Company is a governed multi-agent platform with a dedicated owner assistant experience. Phase 14 has validated free-tier public-model inference, local Windows microphone capture, and Persian speech recognition on real hardware. Authorization boundaries, source provenance, and test-driven engineering remain central; the full assistant and production release are still in progress.
 
 ### Highlights
 
@@ -89,7 +89,7 @@ Extera AI Company is a governed multi-agent platform with a dedicated SEVERUS ow
 
 ### Recent updates
 
-- 2026-11-22: verified SEVERUS Phase 14 local Persian speech and free inference
+- 2026-11-22: verified owner assistant Phase 14 local Persian speech and free inference
 - 2026-11-08: publish Phase 13D commercial access milestone
 - 2026-11-08: Private engineering update completed.
 - 2026-11-08: add jarvis commercial entitlement contract

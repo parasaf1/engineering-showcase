@@ -68,7 +68,7 @@
 - Create: `tests/test_render_showcase.py`
 - Create: `app/robots.ts`, `app/sitemap.ts`
 - Modify: `README.md`, `.gitignore`
-- Modify in LernAva repo: `.github/workflows/publish-showcase.yml`
+- Modify in LearnAva repo: `.github/workflows/publish-showcase.yml`
 
 **Interfaces:**
 - Consumes: allowlisted schema v1 payload with optional `public_update`.
@@ -76,6 +76,6 @@
 
 - [ ] Write Python regression tests for explicit achievements, empty updates, deduplication, cap-eight behavior, and rejected unknown keys/secrets.
 - [ ] Run tests and confirm the empty-update behavior fails against the original publisher.
-- [ ] Make `public_update` optional/empty and update the LernAva workflow to omit it unless the commit subject starts with `showcase:`.
+- [ ] Make `public_update` optional/empty and update the LearnAva workflow to omit it unless the commit subject starts with `showcase:`.
 - [ ] Add metadata, robots, sitemap, README, ignore rules, and a public secret-pattern scan.
 - [ ] Run install, all tests, lint, typecheck, production build, and secret scan before committing.
