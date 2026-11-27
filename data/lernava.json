@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "project_id": "lernava",
-  "display_name": "LearnAva / Zabanyar",
+  "display_name": "LearnAva",
   "status": "Active development",
   "current_milestone": "Validated exam audio and exam-preparation workflows",
   "public_summary": "AI-assisted German-learning and exam-preparation product with Flutter, FastAPI, protected learner delivery, and validated exam-oriented workflows.",
@@ -18,7 +18,7 @@
   "recent_updates": [
     {
       "date": "2026-11-01",
-      "text": "connect LernAva publisher"
+      "text": "connect LearnAva publisher"
     }
   ]
 }

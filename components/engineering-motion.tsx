@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const studies = [
   { name: "LearnAva", image: "/brand/learnava-flow.gif", slug: "lernava" },
-  { name: "Extera / SEVERUS", image: "/brand/extera-flow.gif", slug: "ai-company" },
+  { name: "AI Company", image: "/brand/ai-company-flow.gif", slug: "ai-company" },
 ];
 
 export function EngineeringMotion({ german = false }: { german?: boolean }) {

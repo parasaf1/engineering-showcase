@@ -52,7 +52,7 @@ const fallback: Record<ProjectId, ProjectStatus> = {
   "ai-company": {
     schema_version: 1,
     project_id: "ai-company",
-    display_name: "AI Company / Extera",
+    display_name: "AI Company",
     status: "Portfolio evidence available",
     current_milestone: "Public status sync is intentionally optional",
     public_summary: "A multi-agent AI platform focused on governed, verifiable execution.",

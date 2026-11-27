@@ -16,7 +16,7 @@ def payload(update=""):
     return {
         "schema_version": 1,
         "project_id": "lernava",
-        "display_name": "LearnAva / Zabanyar",
+        "display_name": "LearnAva",
         "status": "Active development",
         "current_milestone": "Validated learning workflows",
         "public_summary": "Cross-stack learning product.",

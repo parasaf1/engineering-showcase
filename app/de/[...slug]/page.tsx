@@ -27,7 +27,7 @@ const pages: Record<string, Entry> = {
     "points": [
       "Python und FastAPI",
       "Authentifizierung und Zugriffskontrolle",
-      "Persistente Aufgaben und Freigaben in Extera",
+      "Persistente Aufgaben und Freigaben in AI Company",
       "Geschützte Medienbereitstellung in LearnAva"
     ],
     "decisions": [
@@ -69,7 +69,7 @@ const pages: Record<string, Entry> = {
     "caseHref": "/de/projects/lernava"
   },
   "projects/ai-company": {
-    "title": "Extera AI Company / SEVERUS",
+    "title": "AI Company",
     "lead": "Kontrollierte KI-Agentenplattform mit einer persönlichen Assistenz und lokalem Spracheingang.",
     "role": "Systemdesign, Implementierung, Sicherheitsgrenzen und reale Windows-Validierung.",
     "points": [

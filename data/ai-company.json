@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "project_id": "ai-company",
-  "display_name": "AI Company / Extera",
+  "display_name": "AI Company",
   "status": "Active development",
-  "current_milestone": "Phase 14 — SEVERUS owner assistant: local voice validation and governed workflows (in progress)",
-  "public_summary": "Extera AI Company is a governed multi-agent platform with a dedicated SEVERUS owner-assistant experience. Phase 14 has validated free-tier public-model inference, local Windows microphone capture, and Persian speech recognition on real hardware. Authorization boundaries, source provenance, and test-driven engineering remain central; the full assistant and production release are still in progress.",
+  "current_milestone": "Phase 14 — owner assistant: local voice validation and governed workflows (in progress)",
+  "public_summary": "AI Company is a governed multi-agent platform with a dedicated owner assistant experience. Phase 14 has validated free-tier public-model inference, local Windows microphone capture, and Persian speech recognition on real hardware. Authorization boundaries, source provenance, and test-driven engineering remain central; the full assistant and production release are still in progress.",
   "highlights": [
     "Integrated a real opt-in free-model inference path through policy-owned routing and a local zero-spend request ledger.",
     "Implemented explicit, local-only microphone capture and offline Whisper speech-to-text adapters; no always-on listening or cloud audio upload.",
@@ -21,11 +21,11 @@
     "Private source, model API keys, prompts, personal memory, user records, and commercial customer information are excluded from publication.",
     "Public portfolio only describes sanitized engineering evidence; verified Phase 14 work remains on an unmerged development branch."
   ],
-  "public_update": "verified SEVERUS Phase 14 local Persian speech and free inference",
+  "public_update": "verified owner assistant Phase 14 local Persian speech and free inference",
   "recent_updates": [
     {
       "date": "2026-11-22",
-      "text": "verified SEVERUS Phase 14 local Persian speech and free inference"
+      "text": "verified owner assistant Phase 14 local Persian speech and free inference"
     },
     {
       "date": "2026-11-08",

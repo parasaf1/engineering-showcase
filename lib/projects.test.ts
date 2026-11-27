@@ -71,7 +71,7 @@ test("aggregates only explicit achievements in newest-first order", () => {
       JSON.stringify({
         ...valid,
         project_id: "ai-company",
-        display_name: "AI Company / Extera",
+        display_name: "AI Company",
         recent_updates: [{ date: "2026-11-02", text: "Added execution tracing" }],
       }),
     );

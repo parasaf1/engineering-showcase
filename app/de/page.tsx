@@ -18,7 +18,7 @@ const rollen = [
 ];
 
 export default function GermanHome() {
-  const extera = loadProjectData("ai-company");
+  const aiCompany = loadProjectData("ai-company");
   return <main lang="de">
     <section className="hero shell">
       <p className="eyebrow">Parsa Afshar Fard · Umzug nach Wien geplant</p>
@@ -36,9 +36,9 @@ export default function GermanHome() {
       <p className="section-label">Ausgewählte Projekte</p>
       <div className="section-heading"><h2>Technik mit überprüfbaren Ergebnissen</h2><p>Öffentliche Fallstudien; der proprietäre Quellcode bleibt privat.</p></div>
       <div className="projects-grid">
-        <article className="project-card"><p className="eyebrow">KI-Plattform und persönliche Assistenz</p><h3>Extera AI Company / SEVERUS</h3>
+        <article className="project-card"><p className="eyebrow">KI-Plattform und persönliche Assistenz</p><h3>AI Company</h3>
           <p>Kontrollierte Multi-Agenten-Architektur, Modell-Routing, Freigaben und lokale Sprachverarbeitung.</p>
-          <p><b>Projektstatus:</b> {extera.current_milestone.match(/Phase\s+\d+[A-Z]?/i)?.[0] ?? "Extera"} – in Entwicklung</p>
+          <p><b>Projektstatus:</b> {aiCompany.current_milestone.match(/Phase\s+\d+[A-Z]?/i)?.[0] ?? "AI Company"} – in Entwicklung</p>
           <p>Live-Tests mit einem kostenlosen KI-Modell und lokaler persischer Spracherkennung; die vollständige Betriebsfreigabe steht noch aus.</p>
           <Link className="text-link" href="/de/projects/ai-company">Fallstudie lesen →</Link>
         </article>
